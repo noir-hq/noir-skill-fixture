@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "name": "uppercase_text",
+  "description": "Uppercase ASCII letters in a text string.",
+  "abi": "noir-json-v1",
+  "module": {
+    "path": "uppercase.wasm",
+    "sha256": "350d93769ca5179462694cc9057f1a04685db83b5b61e348a38ae6fc4f394096"
+  },
+  "capabilities": [],
+  "inputs": {
+    "text": "string"
+  },
+  "outputs": {
+    "text": "string"
+  },
+  "limits": {
+    "request_bytes": 4096,
+    "output_bytes": 4096
+  }
+}
